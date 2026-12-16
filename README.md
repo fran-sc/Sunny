@@ -4,7 +4,7 @@
 
 #### Project: Sunny
 
-`[Unity ver.: 6.2.8f1]`
+`[Unity ver.: 6.6.5f1]`
 
 <center>
 
